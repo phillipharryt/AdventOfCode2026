@@ -6,7 +6,7 @@ https://adventofcode.com/
 
 1. I will write my solutions in bash
 2. I will use no AI 
-3. I am allowed to google, but not use any ai summaries, or look at anyone else's solutions. This means I will be using [kagi](kagi.com) for search, as it doesn't use provide ai summaries by default. 
+3. I am allowed to google, but not use any ai summaries, or look at anyone else's solutions. This means I will be using [kagi](https://kagi.com) for search, as it doesn't use provide ai summaries by default. 
 4. I will document my thought process as I solve
 5. I will upload my solutions  
 
